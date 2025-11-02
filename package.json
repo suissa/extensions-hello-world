@@ -18,10 +18,10 @@
     "boom": "^7.2.0",
     "color": "^3.0.0",
     "commander": "^2.15.0",
-    "hapi": "^17.8.4",
+    "hapi": "^18.1.0",
     "inert": "^5.1.0",
-    "jsonwebtoken": "^8.2.0",
-    "request": "^2.85.0",
-    "selfsigned": "^1.10.2"
+    "jsonwebtoken": "^9.0.0",
+    "request": "^2.88.2",
+    "selfsigned": "^4.0.0"
   }
 }
